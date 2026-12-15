@@ -294,10 +294,10 @@ void drawPiano() {
 void drawUI() {
     ImGui::SetNextWindowPos(ImVec2(0, 0));
     ImGui::SetNextWindowSize(ImGui::GetIO().DisplaySize);
-    ImGui::Begin("Wave Synth", nullptr,
+    ImGui::Begin("Svoy Synth", nullptr,
                  ImGuiWindowFlags_NoDecoration | ImGuiWindowFlags_NoMove |
                      ImGuiWindowFlags_NoSavedSettings);
-    ImGui::TextUnformatted("WAVE SYNTH / SVOY DAW");
+    ImGui::TextUnformatted("SVOY SYNTH / SVOY DAW");
     const char* names[] = {"1  Sine", "2  Saw Lead", "3  Pluck", "4  Pad"};
     for (int i = 0; i < 4; ++i) {
         if (i)
@@ -348,7 +348,7 @@ int main() {
     glfwWindowHint(GLFW_CONTEXT_VERSION_MAJOR, 3);
     glfwWindowHint(GLFW_CONTEXT_VERSION_MINOR, 3);
     glfwWindowHint(GLFW_OPENGL_PROFILE, GLFW_OPENGL_CORE_PROFILE);
-    auto* window = glfwCreateWindow(820, 620, "Wave Synth", nullptr, nullptr);
+    auto* window = glfwCreateWindow(820, 620, "Svoy Synth", nullptr, nullptr);
     if (!window) {
         glfwTerminate();
         return 1;
